@@ -1,0 +1,31 @@
+biofier_label	species_bucket	taxonomy_id
+Adenovirus	Mastadenovirus blackbeardi	3241406
+Bordetella parapertussis	Bordetella parapertussis	519
+Bordetella pertussis	Bordetella pertussis	520	
+Chlamydia pneumoniae	Chlamydia pneumoniae	83558	
+Coronavirus 229E	Alphacoronavirus chicagoense	3433756
+Coronavirus HKU	Betacoronavirus hongkongense	3433758	
+Coronavirus NL63	Alphacoronavirus amsterdamense	3433809
+Coronavirus OC43	Betacoronavirus gravedinis	3433757
+Influenza A	Alphainfluenzavirus influenzae	2955291	
+Influenza A/H1	Alphainfluenzavirus influenzae	2955291
+Influenza A/H1-2009	Alphainfluenzavirus influenzae	2955291
+Influenza A/H3	Alphainfluenzavirus influenzae	2955291
+Influenza B	Betainfluenzavirus influenzae	2955465
+MERS	Betacoronavirus cameli	3433633
+Metapneumovirus	Metapneumovirus hominis	3048148
+Mycoplasma pneumoniae	Mycoplasmoides pneumoniae	2104
+Parainfluenza 1	Respirovirus laryngotracheitidis	3049952
+Parainfluenza 2	Orthorubulavirus laryngotracheitidis	3052557
+Parainfluenza 3	Respirovirus pneumoniae	3049953
+Parainfluenza 4	Orthorubulavirus hominis	3052556
+RSV	Orthopneumovirus hominis	3049954
+Rhinovirus/enterovirus	Enterovirus alpharhino	3428501
+Rhinovirus/enterovirus	Enterovirus betarhino	3428503
+Rhinovirus/enterovirus	Enterovirus cerhino	3428504
+Rhinovirus/enterovirus	Enterovirus alphacoxsackie	3428500
+Rhinovirus/enterovirus	Enterovirus betacoxsackie	3428502
+Rhinovirus/enterovirus	Enterovirus coxsackiepol	3428505
+Rhinovirus/enterovirus	Enterovirus deconjuncti	3428506	
+SARS-CoV-2	Betacoronavirus pandemicum	3418604
+unmapped	
