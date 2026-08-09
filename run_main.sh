@@ -2,11 +2,12 @@
 
 echo "Running virus diagnostics: metagenomics pipeline..."
 
-nextflow run /well/bag/users/vbr851/software/respiratory_diagnostics \
+nextflow run /home/melody/software/respiratory_virus_diagnostics \
       --inputFastq data/samples \
       -resume \
       --outDir output \
-      -with-report -with-trace -profile conda,bmrc \
+      --dbDir /home/melody/dbs \
+      -with-report -with-trace -profile conda,mmmtower \
       -with-dag
 
 mkdir -p reports
